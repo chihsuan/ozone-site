@@ -7,7 +7,7 @@ slug: /
 
 ## What is Apache Ozone?
 
-This line was added to test the pull request preview.
+This line was updated to test the pull request preview.
 
 Apache Ozone is a scalable, distributed object store designed for lakehouse workloads,
 AI/ML, and cloud-native applications.
