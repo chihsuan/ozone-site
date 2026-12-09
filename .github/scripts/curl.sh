@@ -23,3 +23,4 @@ while [ "$(curl -so /dev/null -w '%{http_code}' http://localhost:3001)" != 200 ]
   sleep 1;
 done
 echo 'Website homepage is responsive.'
+# Preview test: this pull request changes only .github
